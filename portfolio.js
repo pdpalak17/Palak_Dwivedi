@@ -146,11 +146,6 @@ if(matchMedia("(prefers-reduced-motion: no-preference) and (pointer: fine)").mat
     art.style.removeProperty("--art-x");art.style.removeProperty("--art-y");
   });
 }
-let turtleTimer;
-el("turtle").addEventListener("click",()=>{
-  el("turtle").classList.add("greet"); clearTimeout(turtleTimer);
-  turtleTimer=setTimeout(()=>el("turtle").classList.remove("greet"),1800);
-});
 function link(label,url) {
   const a=make("a","",label); a.href=url; a.target="_blank"; a.rel="noopener noreferrer"; return a;
 }

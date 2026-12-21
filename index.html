@@ -6,7 +6,9 @@
  <meta name="description" content="Palak Dwivedi — AI/ML engineer and researcher. Explore projects, research, experience and credentials.">
  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
  <link rel="stylesheet" href="portfolio.css">
+ <link rel="stylesheet" href="characters.css">
  <script defer src="portfolio-data.js"></script><script defer src="portfolio.js"></script>
+ <script defer src="voices.js"></script><script defer src="characters.js"></script>
  <title>Palak Dwivedi — AI/ML Engineer</title>
 </head>
 <body>
@@ -26,8 +28,14 @@
      <div class="hero-actions"><a class="primary" href="#projects">Explore projects <span>↘</span></a><a class="text-link" href="Palak_Dwivedi_Resume.pdf" download>Resume <span>↓</span></a></div>
     </div>
    </div>
-   <div class="hero-character"><img class="avatar" src="assets/showcase/palak-standing.png" alt="Illustrated standing portrait of Palak wearing headphones"></div>
-   <button class="turtle" id="turtle" aria-label="Say hello to the turtle"><img src="assets/showcase/turtle.png" alt=""><span class="turtle-note" aria-live="polite">Hello!</span></button>
+   <button class="hero-character" id="pdCharacter" aria-label="Talk with Palak, PD" aria-controls="characterDialogue"><img class="avatar" src="assets/showcase/palak-standing.png" alt=""></button>
+   <button class="turtle" id="turtle" aria-label="Talk with dev.dwivedi, DD the turtle" aria-controls="characterDialogue"><img src="assets/showcase/turtle.png" alt=""></button>
+   <div class="character-hint"><span aria-hidden="true">✦</span> Meet PD &amp; DD <small>Click any character to see how we fight</small><button id="voiceToggle" aria-pressed="false">Intro voice on</button></div>
+   <div class="character-dialogue" id="characterDialogue" hidden>
+    <div class="dialogue-top"><span id="dialogueSpeaker"></span><button id="closeDialogue" aria-label="Close conversation">×</button></div>
+    <p id="dialogueText" aria-live="polite" aria-atomic="true"></p>
+    <div class="dialogue-bottom"><span id="dialogueCount"></span><button id="nextDialogue">Next →</button></div>
+   </div>
    <div class="hero-bottom"><a href="#statement">SCROLL TO EXPLORE <b>↓</b></a></div>
   </section>
   <section class="statement" id="statement">
@@ -55,11 +63,11 @@
   <section class="skills-section editorial" id="expertise">
    <div class="section-kicker"><span>TECHNICAL EXPERTISE</span></div>
    <div class="editorial-grid"><h2>THE<br>TOOLKIT<i>.</i></h2><div class="skill-groups">
-    <div><h3>Languages</h3><p>Python · Java · C++ · JavaScript · TypeScript · HTML · CSS · MATLAB · Embedded C</p></div>
-    <div><h3>Frameworks</h3><p>Scikit-learn · TensorFlow · Keras · PyTorch · OpenCV · NumPy · Pandas · Matplotlib · FastAPI · SQLAlchemy</p></div>
-    <div><h3>Databases</h3><p>MySQL · PostgreSQL · MongoDB · Vector databases</p></div>
-    <div><h3>Methods &amp; platforms</h3><p>Machine learning · Deep learning · Computer vision · Reinforcement learning · RAG · Explainable AI · Multi-agent systems · APIs · DevOps · AWS · Docker · Robotics</p></div>
-    <div><h3>Algorithms &amp; tools</h3><p>Random Forest · XGBoost · SVM · GRU · K-Means · DBSCAN · PCA · LIME · SHAP · Streamlit · Raspberry Pi · Intel RealSense · DIgSILENT PowerFactory · LaTeX</p></div>
+    <div><h3>Languages</h3><p>Python · Java · JavaScript · TypeScript</p></div>
+    <div><h3>ML/CV</h3><p>PyTorch · TensorFlow · Keras · Scikit-learn · XGBoost · OpenCV · MediaPipe · NumPy · Pandas</p></div>
+    <div><h3>Backend and Tools</h3><p>FastAPI · SQLAlchemy · Streamlit · Docker · AWS</p></div>
+    <div><h3>Databases</h3><p>MySQL · PostgreSQL · MongoDB</p></div>
+    <div><h3>Engineering</h3><p>MATLAB · DIgSILENT PowerFactory · Raspberry Pi · ESP32</p></div>
    </div></div>
   </section>
   <section class="experience-section editorial" id="experience">
