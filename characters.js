@@ -31,6 +31,7 @@
   const seen = {PD: false, DD: false};
   const audio = new Audio();
   audio.preload = "none";
+  audio.playbackRate = 1.25;
   let muted = false;
   try { muted = localStorage.getItem("portfolio-voices-muted") === "true"; } catch {}
   const muteButton = document.getElementById("voiceToggle");
@@ -118,7 +119,7 @@
         const candidates = preferred.length ? preferred : voices.filter(v => /^en/i.test(v.lang));
         if (candidates.length) utterance.voice = candidates[who === "PD" ? 0 : Math.min(1, candidates.length - 1)];
         utterance.pitch = who === "PD" ? 1.08 : 0.86;
-        utterance.rate = 0.95;
+        utterance.rate = 1.25;
         utterance.lang = "en-IN";
         utterance.onend = () => { if (token === generation) { clearTimeout(timer); timer = setTimeout(advance, 650); } };
         utterance.onerror = () => { if (token === generation) silentAdvance(); };
