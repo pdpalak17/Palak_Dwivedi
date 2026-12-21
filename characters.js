@@ -54,7 +54,7 @@
     syncMute();
     if (active) showLine();
   });
-  let sequence = [], index = 0, cursor = 0, timer, hideTimer, active = false, introduction = false;
+  let sequence = [], index = 0, cursor = 0, timer, hideTimer, active = false;
   let lastTrigger = null;
 
   function clearTimers() {
@@ -106,8 +106,8 @@
     const words = line.trim().split(/\s+/).length;
     const readingTime = Math.max(4500, words * 420 + 1800);
     const silentAdvance = () => { timer = setTimeout(advance, readingTime); };
-    if (muted || !introduction) silentAdvance();
-    if (!muted && introduction && index === 0) {
+    if (muted) silentAdvance();
+    if (!muted) {
       const clip = (window.portfolioVoices || []).find(item => item.speaker === who && item.text === line);
       const token = generation;
       const fallback = () => {
@@ -146,11 +146,9 @@
     if (!seen[who]) {
       sequence = intros[who];
       seen[who] = true;
-      introduction = true;
     } else {
       sequence = conversations[cursor];
       cursor = (cursor + 1) % conversations.length;
-      introduction = false;
     }
     index = 0;
     showLine();
