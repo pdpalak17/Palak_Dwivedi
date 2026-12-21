@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#eb2019"/><stop offset=".55" stop-color="#ad0b0a"/><stop offset="1" stop-color="#420708"/></linearGradient>
+ <linearGradient id="body" x2=".3" y2="1"><stop stop-color="#ff7160"/><stop offset=".34" stop-color="#e92a20"/><stop offset=".7" stop-color="#81100c"/><stop offset="1" stop-color="#290a0b"/></linearGradient>
+ <pattern id="lines" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0L5 5" stroke="#130607" opacity=".16" stroke-width="1"/></pattern>
+</defs>
+<path fill="url(#bg)" d="M0 0h600v360H0z"/><path fill="url(#lines)" d="M0 0h600v360H0z"/>
+<g fill="none" stroke="#ff8a73" opacity=".36"><path d="M0 295L600 95M0 309L600 109M0 323L600 123M0 337L600 137"/><path d="M0 30Q180 95 305 0M0 57Q181 108 350 0M0 83Q195 130 398 0"/></g>
+<text x="28" y="95" font-family="Arial,sans-serif" font-weight="900" font-size="77" letter-spacing="-5" fill="#27080b" opacity=".76">PORSCHE</text>
+<ellipse cx="300" cy="282" rx="258" ry="19" fill="#2b0808" opacity=".7"/>
+<path d="M42 223L69 202 155 191 209 150Q235 131 287 132L342 138Q380 145 420 184L491 195Q536 205 554 231L554 255 515 266 77 267 42 252Z" fill="url(#body)" stroke="#3d0c0c" stroke-width="4"/>
+<path d="M155 191L213 152Q233 140 281 141L334 146Q369 152 405 183L325 190Z" fill="#1b171a" stroke="#5f1715" stroke-width="3"/>
+<path d="M220 154Q246 143 282 145L319 148 326 185 173 187Z" fill="#514044"/>
+<path d="M335 150Q365 155 398 181L342 185Z" fill="#44363a"/>
+<path d="M48 225Q120 205 174 199L319 196 418 190 496 205 529 221 440 216 357 217 157 222 48 239Z" fill="#e83b2b"/>
+<path d="M63 246L143 236 316 232 415 222 532 232 551 244 549 256 515 263 75 265Z" fill="#3a1012"/>
+<path d="M166 217Q273 202 397 199M82 210L141 200M424 194L488 202" fill="none" stroke="#ff8870" stroke-width="3"/>
+<path d="M48 215L35 196 100 195 117 205 71 208" fill="#751511" stroke="#3d0c0c" stroke-width="3"/>
+<path d="M492 205Q525 208 542 228L505 222Z" fill="#fba38a"/>
+<g fill="#18171a" stroke="#340b0d" stroke-width="4"><circle cx="131" cy="249" r="35"/><circle cx="451" cy="246" r="35"/></g>
+<g fill="#494045" stroke="#8d6b65" stroke-width="2"><circle cx="131" cy="249" r="23"/><circle cx="451" cy="246" r="23"/></g>
+<g stroke="#211b20" stroke-width="5"><path d="M131 226v46m-22-23h44m-38-16 32 32m0-32-32 32M451 223v46m-22-23h44m-38-16 32 32m0-32-32 32"/></g>
+<g fill="#e43a2b"><circle cx="131" cy="249" r="5"/><circle cx="451" cy="246" r="5"/></g>
+<g fill="#fca395" font-family="monospace" font-size="9" letter-spacing="2"><text x="28" y="330">STUDY SERIES / 911</text><text x="466" y="330">01 — 26</text></g>
+</svg>

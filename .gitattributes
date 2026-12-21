@@ -40,3 +40,8 @@
 *.woff2 filter=lfs diff=lfs merge=lfs -text
 *.xz filter=lfs diff=lfs merge=lfs -text
 *.zip filter=lfs diff=lfs merge=lfs -text
+
+# Serve portfolio media directly on GitHub Pages
+assets/** -filter -diff -merge -text
+verification/** -filter -diff -merge -text
+Palak_Dwivedi_Resume.pdf -filter -diff -merge -text
